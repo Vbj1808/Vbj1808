@@ -9,7 +9,7 @@
 
 # Balaji Jegadeesh Vijayaraghavan
 
-**Building production-grade LLM infrastructure — pipelines, provenance, and agents that work in the real world.**
+**Building production-grade LLM infrastructure — pipelines, provenance and agents that work in the real world.**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/vbj1808)
 [![PyPI](https://img.shields.io/badge/PyPI-Dokis-38bdf8?style=flat-square&logo=pypi&logoColor=white)](https://pypi.org/project/dokis)
@@ -30,7 +30,7 @@ profile = {
     "education"  : "MS Computer Science @ Binghamton University (May 2026)",
     "currently"  : ["SWE @ ProMed Health+", "Research Assistant @ Watson College"],
     "published"  : "HopeLink · IISE Annual Conference 2026",
-    "open_to"    : "AI Engineering / Agentic AI roles · Summer 2026",
+    "open_to"    : "AI Engineering / Agentic AI roles / Full Stack Developer roles · Summer 2026",
 }
 ```
 
@@ -39,7 +39,7 @@ profile = {
 ## `$ ls ./projects`
 
 ### 🔷 [Dokis](https://github.com/Vbj1808/dokis) &nbsp;·&nbsp; `pip install dokis`
-> **RAG Provenance Middleware** — verifies every LLM claim is grounded in a retrieved source
+> **RAG Provenance Middleware** - verifies every LLM claim is grounded in a retrieved source
 
 ```
 Query → Retrieval → [DOKIS LAYER] → Grounded ✓ / Ungrounded ✗ → Audit Log
