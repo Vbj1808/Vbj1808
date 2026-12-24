@@ -27,7 +27,7 @@ First author · Accepted, IISE Annual Conference 2026 · Not yet public
 
 | Where | What I did |
 |:--|:--|
-| **BNY** (Bank of New York Mellon), via Quadrant Technologies<br>Jul 2026 – present | AI Engineer. Java, Spring Boot, Oracle and Angular. |
+| **BNY** (Bank of New York Mellon), via Quadrant Technologies<br>Jul 2026 – present | AI Engineer. Java, Python, Spring Boot, FastAPI, LangGraph. |
 | **ProMed Health+**<br>Nov 2025 – Jun 2026 | HIPAA-compliant SaaS with 50+ production APIs, on Azure. |
 | **Binghamton University**<br>Jun 2025 – May 2026 | Research assistant on HopeLink. MS in Computer Science, May 2026. |
 | **LTIMindtree**<br>Aug 2021 – Sep 2024 | Senior Software Engineer. Data lineage for 20,000+ assets, and document validation cut from 30 minutes to 60 seconds. |
